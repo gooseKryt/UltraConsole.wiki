@@ -23,7 +23,7 @@ In UltraConsole, window and buffer are the same, and there is no scrolling throu
 
 ### Example app
 
-```
+```cs
 using Console = UltraConsole.UConsole;
 
 namespace ExampleApp;
@@ -46,6 +46,8 @@ internal class Program
 ![Result of running the app](https://cdn.discordapp.com/attachments/716958123482415166/1193405097875619840/image.png?ex=65ac981b&is=659a231b&hm=07a0c856b3d19047c1cbd82beaf9222baae20d7fa9b344ef688590e58bd786e0&)
 
 As you can see, window is handled and controlled by UltraConsole, you cant scroll or change size. This ensures that your app displays the way it should be.
+
+**Next: [Colors and effects](https://github.com/gooseKryt/UltraConsole/wiki/Colors-and-effects)**
 
 ## Troubleshooting
 
