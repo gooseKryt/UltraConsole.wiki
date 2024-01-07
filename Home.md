@@ -1,5 +1,3 @@
-![wip](https://github.com/gooseKryt/UltraConsole/assets/110625604/829d5204-01b5-4688-b4ad-562105da1195)
-
 # UltraConsole
 
 **UltraConsole**'s main purpose is to use full potential of window console in **C#**. The library handles all of the heavy lifting, and lets you access all of the features, which makes using console much easier.
@@ -22,3 +20,10 @@ See: [Add or remove references by using the Reference Manager](https://learn.mic
 ## Next steps
 
 You can get started from [here](https://github.com/gooseKryt/UltraConsole/wiki/Getting-started).
+
+If you're unfamiliar with the library, it is recommended to read the wiki in this order:
+1. [Getting started](https://github.com/gooseKryt/UltraConsole/wiki/Getting-started)
+2. [Colors and effects](https://github.com/gooseKryt/UltraConsole/wiki/Colors-and-effects)
+3. [Data types](https://github.com/gooseKryt/UltraConsole/wiki/Data-Types)
+4. [Fonts](https://github.com/gooseKryt/UltraConsole/wiki/Fonts)
+5. [Reading and writing to buffer](https://github.com/gooseKryt/UltraConsole/wiki/Reading-and-writing-to-buffer)
