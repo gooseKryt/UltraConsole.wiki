@@ -47,8 +47,6 @@ internal class Program
 
 As you can see, window is handled and controlled by UltraConsole, you cant scroll or change size. This ensures that your app displays the way it should be.
 
-**Next: [Colors and effects](https://github.com/gooseKryt/UltraConsole/wiki/Colors-and-effects)**
-
 ## Troubleshooting
 
 **CA1416**: This call site is reachable on all platforms. 'Method' is only supported on: 'Windows' 7.0 and later.
