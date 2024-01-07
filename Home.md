@@ -1,5 +1,7 @@
 # UltraConsole
 
+![wip](https://github.com/gooseKryt/UltraConsole/assets/110625604/829d5204-01b5-4688-b4ad-562105da1195)
+
 **UltraConsole**'s main purpose is to use full potential of window console in **C#**. The library handles all of the heavy lifting, and lets you access all of the features, which makes using console much easier.
 
 ## Installation
