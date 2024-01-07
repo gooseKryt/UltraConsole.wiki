@@ -16,3 +16,7 @@ You can install UltraConsole from [NuGet](https://www.nuget.org/packages/UltraCo
 2. Go to dependencies and add the dll file.
 
 See: [Add or remove references by using the Reference Manager](https://learn.microsoft.com/en-us/visualstudio/ide/how-to-add-or-remove-references-by-using-the-reference-manager?view=vs-2022)
+
+## Next steps
+
+You can get started from [here](https://github.com/gooseKryt/UltraConsole/wiki/Getting-started).
